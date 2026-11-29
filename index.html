@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#124638">
+<meta name="description" content="日本全国の街を、田園都市線で測る。駅周辺の特徴と類似度を公開データで比較。">
+<title>田園都市線度</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<header class="hero">
+  <div class="shell">
+    <nav aria-label="ページ内"><a href="./"><i class="logo">DT</i> 田園都市線度</a><a href="#method">評価方法</a></nav>
+    <div class="hero-inner">
+      <div><p class="eyebrow">駅周辺の比較 · 調査版</p><h1>日本全国の街を、<br>田園都市線で測る。</h1>
+      <p>いつもの駅は、田園都市線のどの街に似ている？</p></div>
+      <div id="line-map" class="line-map" aria-hidden="true"></div>
+    </div>
+  </div>
+</header>
+<main class="shell">
+  <div id="load" role="status">駅データを読み込み中…</div>
+  <div id="content" hidden>
+    <section class="panel search-panel" aria-labelledby="pick">
+      <div class="section-title"><h2 id="pick">比較する駅</h2><span id="count" class="muted"></span></div>
+      <div class="data-date">
+        <strong>データ更新日 <time id="data-date"></time></strong>
+        <span id="source-periods"></span>
+      </div>
+      <div class="controls">
+        <div><label for="query">調べたい駅</label><input id="query" type="search" autocomplete="off" placeholder="駅名・都道府県・路線で絞り込み" aria-controls="target">
+        <select id="target" aria-label="調べたい駅の候補"></select><p id="matches" class="small muted" role="status"></p></div>
+        <div><label for="base">基準にする田園都市線の駅</label><select id="base"></select></div>
+      </div>
+    </section>
+    <div class="grid">
+      <section class="panel result" aria-labelledby="result-title"><h2 id="result-title"></h2>
+        <div class="gauge" id="gauge"><div><strong id="score"></strong><span id="score-unit"></span></div></div>
+        <p id="coverage" class="small muted"></p><p id="comment"></p><div id="best" class="best"></div>
+      </section>
+      <section class="panel"><h2>街の特徴</h2><div id="legend" class="legend"></div><div id="radar"></div>
+        <div id="differences"></div>
+      </section>
+    </div>
+    <section class="panel"><div class="section-title"><h2>分類の重み</h2><button id="reset" type="button">初期値に戻す</button></div>
+      <p class="small muted">調査版は比較可能な指標で計算します。重みが0の分類は計算から外れます。</p><div id="weights"></div>
+    </section>
+    <div class="grid rankings">
+      <section class="panel"><h2>田園都市線の類似度</h2><p class="small muted">各駅を押すと比較基準を切り替えられます。</p><ol id="ranking" class="ranking"></ol></section>
+      <section class="panel"><h2 id="reverse-title">似ている全国の駅</h2><p class="small muted">登録した全国駅から逆引きします。</p><ol id="reverse" class="ranking"></ol></section>
+    </div>
+    <section class="panel"><h2>評価の根拠</h2><div id="evidence" class="evidence"></div></section>
+  </div>
+  <section class="panel" id="method"><h2>評価方法</h2><p>駅周辺の特徴を0〜100で表し、指標の差から類似度を計算します。調査版は公開データで比較できる6指標を使用し、各駅の欠損状況を結果に表示します。</p><a href="./docs/criteria.md">採点基準・類似度の詳細</a></section>
+</main>
+<footer class="shell">田園都市線度 · 非公式の街比較プロジェクト</footer>
+</body>
+</html>
