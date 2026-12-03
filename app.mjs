@@ -37,7 +37,7 @@ async function load() {
   const updatedOn = [baseData.updatedOn,nationalData.updatedOn].sort().at(-1);
   byId('data-date').dateTime = updatedOn;
   byId('data-date').textContent = japaneseDate(updatedOn);
-  byId('source-periods').textContent = `土地利用 ${criteria.sourcePeriods.scale} ／ 駅別乗降客数 ${criteria.sourcePeriods.activity}`;
+  byId('source-periods').textContent = `駅台帳 2025年版 ／ 土地利用 ${criteria.sourcePeriods.scale} ／ 駅別乗降客数 ${criteria.sourcePeriods.activity}`;
   byId('line-map').innerHTML = lineMap(baseline);
   let preferred = national.find(s => s.name === 'センター南')?.id ?? all[0].id;
 
@@ -105,7 +105,7 @@ async function load() {
     byId('best').textContent = top ? `最も似ている別の駅 · ${label(top.station)} ${percent(top.score)}` : '最も似ている駅 · 算出なし';
     byId('ranking').innerHTML = rankMarkup(forward,b.id);
     byId('reverse').innerHTML = rankMarkup(ranked(b,national,groups,weights),a?.id);
-    byId('reverse-title').textContent = label(b) + 'に似ている全国の駅';
+    byId('reverse-title').textContent = label(b) + 'に似ている東京・神奈川の駅';
     byId('legend').innerHTML = a ? `<span>${escape(label(a))}</span><span>${escape(label(b))}</span>` : '';
     const axes = metrics.filter(([key]) => pilotKeys.has(key));
     byId('radar').innerHTML = a ? radar(axes,a,b) : '';
