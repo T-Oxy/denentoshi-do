@@ -1,0 +1,2113 @@
+{
+  "criteriaVersion": "0.1.0",
+  "dataset": "research",
+  "updatedOn": "2026-12-01",
+  "stations": [
+    {
+      "id": "tokyu-dt01",
+      "name": "渋谷",
+      "prefecture": "東京都",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT01",
+      "lat": 35.65945,
+      "lon": 139.701035,
+      "group": "003922",
+      "comment": "高い建物が目立つ街並み",
+      "metrics": {
+        "scale": {
+          "value": 99.7,
+          "evidence": "2021年度・半径1,000m。建物用地 255/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 40.8,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 92/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 100,
+          "evidence": "2021年度・半径500m。高層建物 59/75区画（対象75区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 0.7,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 1/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 16.1,
+          "evidence": "半径1kmの標高差（P95−P05）14.5m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 100,
+          "evidence": "2024年度・駅グループ内の最大掲載値 1,770,430人/日（東急電鉄 東横線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt02",
+      "name": "池尻大橋",
+      "prefecture": "東京都",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT02",
+      "lat": 35.65071,
+      "lon": 139.68471,
+      "group": "003972",
+      "comment": "建物用地が広がる駅前",
+      "metrics": {
+        "scale": {
+          "value": 95.8,
+          "evidence": "2021年度・半径1,000m。建物用地 246/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 82.1,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 186/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 43.7,
+          "evidence": "2021年度・半径500m。高層建物 21/74区画（対象74区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 8.8,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 12/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 20.5,
+          "evidence": "半径1kmの標高差（P95−P05）18.5m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 60.0,
+          "evidence": "2024年度・駅グループ内の最大掲載値 63,191人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt03",
+      "name": "三軒茶屋",
+      "prefecture": "東京都",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT03",
+      "lat": 35.643343,
+      "lon": 139.671158,
+      "group": "004016",
+      "comment": "建物用地が広がる駅前",
+      "metrics": {
+        "scale": {
+          "value": 100,
+          "evidence": "2021年度・半径1,000m。建物用地 265/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 100,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 262/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 0,
+          "evidence": "2021年度・半径500m。高層建物 0/70区画（対象70区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 2.2,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 3/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 13.3,
+          "evidence": "半径1kmの標高差（P95−P05）12.0m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 71.2,
+          "evidence": "2024年度・駅グループ内の最大掲載値 136,375人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt04",
+      "name": "駒沢大学",
+      "prefecture": "東京都",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT04",
+      "lat": 35.633035,
+      "lon": 139.660965,
+      "group": "004069",
+      "comment": "低層住宅の広がりが目立つ",
+      "metrics": {
+        "scale": {
+          "value": 96.8,
+          "evidence": "2021年度・半径1,000m。建物用地 246/299区画（対象299区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 100,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 235/299区画（対象299区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 4.0,
+          "evidence": "2021年度・半径500m。高層建物 2/77区画（対象77区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 11.9,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 16/299区画（対象299区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 8.9,
+          "evidence": "半径1kmの標高差（P95−P05）8.0m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 62.4,
+          "evidence": "2024年度・駅グループ内の最大掲載値 74,266人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt05",
+      "name": "桜新町",
+      "prefecture": "東京都",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT05",
+      "lat": 35.6317,
+      "lon": 139.645367,
+      "group": "004078",
+      "comment": "建物用地が広がる駅前",
+      "metrics": {
+        "scale": {
+          "value": 100,
+          "evidence": "2021年度・半径1,000m。建物用地 287/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 100,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 287/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 0,
+          "evidence": "2021年度・半径500m。高層建物 0/76区画（対象76区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 0,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 0/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 11.1,
+          "evidence": "半径1kmの標高差（P95−P05）10.0m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 61.1,
+          "evidence": "2024年度・駅グループ内の最大掲載値 68,296人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt06",
+      "name": "用賀",
+      "prefecture": "東京都",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT06",
+      "lat": 35.62658,
+      "lon": 139.634247,
+      "group": "004109",
+      "comment": "建物用地が広がる駅前",
+      "metrics": {
+        "scale": {
+          "value": 100,
+          "evidence": "2021年度・半径1,000m。建物用地 269/300区画（対象300区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 100,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 269/300区画（対象300区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 0,
+          "evidence": "2021年度・半径500m。高層建物 0/75区画（対象75区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 4.4,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 6/300区画（対象300区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 15.1,
+          "evidence": "半径1kmの標高差（P95−P05）13.6m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 60.4,
+          "evidence": "2024年度・駅グループ内の最大掲載値 65,061人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt07",
+      "name": "二子玉川",
+      "prefecture": "東京都",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT07",
+      "lat": 35.611515,
+      "lon": 139.626494,
+      "group": "004177",
+      "comment": "低層住宅の広がりが目立つ",
+      "metrics": {
+        "scale": {
+          "value": 71.9,
+          "evidence": "2021年度・半径1,000m。建物用地 184/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 77.5,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 175/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 6.2,
+          "evidence": "2021年度・半径500m。高層建物 3/74区画（対象74区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 5.9,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 8/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 24.0,
+          "evidence": "半径1kmの標高差（P95−P05）21.6m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 71.6,
+          "evidence": "2024年度・駅グループ内の最大掲載値 140,353人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt08",
+      "name": "二子新地",
+      "prefecture": "神奈川県",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT08",
+      "lat": 35.607273,
+      "lon": 139.622683,
+      "group": "004198",
+      "comment": "低層住宅の広がりが目立つ",
+      "metrics": {
+        "scale": {
+          "value": 74.0,
+          "evidence": "2021年度・半径1,000m。建物用地 190/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 74.2,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 168/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 0,
+          "evidence": "2021年度・半径500m。高層建物 0/75区画（対象75区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 3.7,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 5/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 7.9,
+          "evidence": "半径1kmの標高差（P95−P05）7.1m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 44.0,
+          "evidence": "2024年度・駅グループ内の最大掲載値 20,845人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt09",
+      "name": "高津",
+      "prefecture": "神奈川県",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT09",
+      "lat": 35.60346,
+      "lon": 139.617665,
+      "group": "004230",
+      "comment": "建物用地が広がる駅前",
+      "metrics": {
+        "scale": {
+          "value": 92.7,
+          "evidence": "2021年度・半径1,000m。建物用地 238/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 84.3,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 191/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 23.2,
+          "evidence": "2021年度・半径500m。高層建物 11/73区画（対象73区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 0,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 0/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 10.8,
+          "evidence": "半径1kmの標高差（P95−P05）9.8m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 48.5,
+          "evidence": "2024年度・駅グループ内の最大掲載値 28,557人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt10",
+      "name": "溝の口",
+      "prefecture": "神奈川県",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT10",
+      "lat": 35.599777,
+      "lon": 139.61054,
+      "group": "004238",
+      "comment": "建物用地が広がる駅前",
+      "metrics": {
+        "scale": {
+          "value": 100,
+          "evidence": "2021年度・半径1,000m。建物用地 262/297区画（対象297区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 90.7,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 202/297区画（対象297区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 33.5,
+          "evidence": "2021年度・半径500m。高層建物 17/78区画（対象78区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 2.2,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 3/297区画（対象297区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 29.9,
+          "evidence": "半径1kmの標高差（P95−P05）26.9m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 76.4,
+          "evidence": "2024年度・駅グループ内の最大掲載値 195,762人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt11",
+      "name": "梶が谷",
+      "prefecture": "神奈川県",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT11",
+      "lat": 35.593785,
+      "lon": 139.605717,
+      "group": "004257",
+      "comment": "建物用地が広がる駅前",
+      "metrics": {
+        "scale": {
+          "value": 100,
+          "evidence": "2021年度・半径1,000m。建物用地 257/295区画（対象295区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 92.7,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 205/295区画（対象295区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 42.0,
+          "evidence": "2021年度・半径500m。高層建物 21/77区画（対象77区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 2.3,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 3/295区画（対象295区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 27.5,
+          "evidence": "半径1kmの標高差（P95−P05）24.7m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 51.9,
+          "evidence": "2024年度・駅グループ内の最大掲載値 36,095人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt12",
+      "name": "宮崎台",
+      "prefecture": "神奈川県",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT12",
+      "lat": 35.58709,
+      "lon": 139.59085,
+      "group": "004271",
+      "comment": "建物用地が広がる駅前",
+      "metrics": {
+        "scale": {
+          "value": 100,
+          "evidence": "2021年度・半径1,000m。建物用地 270/300区画（対象300区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 89.3,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 201/300区画（対象300区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 94.4,
+          "evidence": "2021年度・半径500m。高層建物 46/75区画（対象75区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 0.7,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 1/300区画（対象300区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 35.1,
+          "evidence": "半径1kmの標高差（P95−P05）31.6m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 56.0,
+          "evidence": "2024年度・駅グループ内の最大掲載値 47,972人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt13",
+      "name": "宮前平",
+      "prefecture": "神奈川県",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT13",
+      "lat": 35.58496,
+      "lon": 139.582255,
+      "group": "004274",
+      "comment": "建物用地が広がる駅前",
+      "metrics": {
+        "scale": {
+          "value": 100,
+          "evidence": "2021年度・半径1,000m。建物用地 266/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 82.1,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 186/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 58.2,
+          "evidence": "2021年度・半径500m。高層建物 28/74区画（対象74区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 1.5,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 2/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 42.2,
+          "evidence": "半径1kmの標高差（P95−P05）38.0m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 55.5,
+          "evidence": "2024年度・駅グループ内の最大掲載値 46,121人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt14",
+      "name": "鷺沼",
+      "prefecture": "神奈川県",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT14",
+      "lat": 35.579613,
+      "lon": 139.573025,
+      "group": "004290",
+      "comment": "建物用地が広がる駅前",
+      "metrics": {
+        "scale": {
+          "value": 94.5,
+          "evidence": "2021年度・半径1,000m。建物用地 237/295区画（対象295区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 75.9,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 168/295区画（対象295区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 50.0,
+          "evidence": "2021年度・半径500m。高層建物 25/77区画（対象77区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 3.0,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 4/295区画（対象295区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 44.5,
+          "evidence": "半径1kmの標高差（P95−P05）40.0m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 59.2,
+          "evidence": "2024年度・駅グループ内の最大掲載値 59,568人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt15",
+      "name": "たまプラーザ",
+      "prefecture": "神奈川県",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT15",
+      "lat": 35.577405,
+      "lon": 139.55865,
+      "group": "004296",
+      "comment": "建物用地が広がる駅前",
+      "metrics": {
+        "scale": {
+          "value": 94.2,
+          "evidence": "2021年度・半径1,000m。建物用地 241/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 70.0,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 158/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 74.7,
+          "evidence": "2021年度・半径500m。高層建物 34/70区画（対象70区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 7.4,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 10/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 50.6,
+          "evidence": "半径1kmの標高差（P95−P05）45.6m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 63.2,
+          "evidence": "2024年度・駅グループ内の最大掲載値 78,780人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt16",
+      "name": "あざみ野",
+      "prefecture": "神奈川県",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT16",
+      "lat": 35.56878,
+      "lon": 139.553547,
+      "group": "004314",
+      "comment": "建物用地が広がる駅前",
+      "metrics": {
+        "scale": {
+          "value": 97.0,
+          "evidence": "2021年度・半径1,000m。建物用地 249/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 89.6,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 203/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 34.0,
+          "evidence": "2021年度・半径500m。高層建物 17/77区画（対象77区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 6.6,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 9/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 36.9,
+          "evidence": "半径1kmの標高差（P95−P05）33.2m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 69.1,
+          "evidence": "2024年度・駅グループ内の最大掲載値 118,219人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt17",
+      "name": "江田",
+      "prefecture": "神奈川県",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT17",
+      "lat": 35.558535,
+      "lon": 139.55141,
+      "group": "004340",
+      "comment": "建物用地が広がる駅前",
+      "metrics": {
+        "scale": {
+          "value": 95.1,
+          "evidence": "2021年度・半径1,000m。建物用地 245/303区画（対象303区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 93.7,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 213/303区画（対象303区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 20.5,
+          "evidence": "2021年度・半径500m。高層建物 10/75区画（対象75区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 10.3,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 14/303区画（対象303区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 37.5,
+          "evidence": "半径1kmの標高差（P95−P05）33.8m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 50.1,
+          "evidence": "2024年度・駅グループ内の最大掲載値 31,901人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt18",
+      "name": "市が尾",
+      "prefecture": "神奈川県",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT18",
+      "lat": 35.551265,
+      "lon": 139.54126,
+      "group": "004360",
+      "comment": "建物用地が広がる駅前",
+      "metrics": {
+        "scale": {
+          "value": 83.4,
+          "evidence": "2021年度・半径1,000m。建物用地 212/299区画（対象299区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 81.2,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 182/299区画（対象299区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 30.4,
+          "evidence": "2021年度・半径500m。高層建物 15/76区画（対象76区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 3.7,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 5/299区画（対象299区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 46.5,
+          "evidence": "半径1kmの標高差（P95−P05）41.9m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 52.9,
+          "evidence": "2024年度・駅グループ内の最大掲載値 38,633人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt19",
+      "name": "藤が丘",
+      "prefecture": "神奈川県",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT19",
+      "lat": 35.5434,
+      "lon": 139.52758,
+      "group": "004391",
+      "comment": "建物用地が広がる駅前",
+      "metrics": {
+        "scale": {
+          "value": 91.9,
+          "evidence": "2021年度・半径1,000m。建物用地 235/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 83.7,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 189/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 55.7,
+          "evidence": "2021年度・半径500m。高層建物 25/69区画（対象69区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 5.2,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 7/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 44.8,
+          "evidence": "半径1kmの標高差（P95−P05）40.3m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 46.9,
+          "evidence": "2024年度・駅グループ内の最大掲載値 25,508人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt20",
+      "name": "青葉台",
+      "prefecture": "神奈川県",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT20",
+      "lat": 35.542855,
+      "lon": 139.5173,
+      "group": "004392",
+      "comment": "建物用地が広がる駅前",
+      "metrics": {
+        "scale": {
+          "value": 99.3,
+          "evidence": "2021年度・半径1,000m。建物用地 255/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 89.2,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 202/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 44.5,
+          "evidence": "2021年度・半径500m。高層建物 22/76区画（対象76区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 5.2,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 7/302区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 29.1,
+          "evidence": "半径1kmの標高差（P95−P05）26.2m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 66.4,
+          "evidence": "2024年度・駅グループ内の最大掲載値 98,123人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt21",
+      "name": "田奈",
+      "prefecture": "神奈川県",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT21",
+      "lat": 35.535922,
+      "lon": 139.504593,
+      "group": "004412",
+      "comment": "低層住宅の広がりが目立つ",
+      "metrics": {
+        "scale": {
+          "value": 88.3,
+          "evidence": "2021年度・半径1,000m。建物用地 226/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 93.9,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 212/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 10.1,
+          "evidence": "2021年度・半径500m。高層建物 5/76区画（対象76区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 3.0,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 4/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 40.5,
+          "evidence": "半径1kmの標高差（P95−P05）36.4m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 32.6,
+          "evidence": "2024年度・駅グループ内の最大掲載値 9,505人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt22",
+      "name": "長津田",
+      "prefecture": "神奈川県",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT22",
+      "lat": 35.53183,
+      "lon": 139.494245,
+      "group": "004430",
+      "comment": "建物用地が広がる駅前",
+      "metrics": {
+        "scale": {
+          "value": 80.8,
+          "evidence": "2021年度・半径1,000m。建物用地 206/300区画（対象300区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 79.6,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 179/300区画（対象300区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 20.2,
+          "evidence": "2021年度・半径500m。高層建物 10/76区画（対象76区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 11.1,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 15/300区画（対象300区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 40.9,
+          "evidence": "半径1kmの標高差（P95−P05）36.8m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 70.3,
+          "evidence": "2024年度・駅グループ内の最大掲載値 128,315人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt23",
+      "name": "つくし野",
+      "prefecture": "東京都",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT23",
+      "lat": 35.527065,
+      "lon": 139.48494,
+      "group": "004441",
+      "comment": "低層住宅の広がりが目立つ",
+      "metrics": {
+        "scale": {
+          "value": 89.0,
+          "evidence": "2021年度・半径1,000m。建物用地 227/300区画（対象300区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 95.6,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 215/300区画（対象300区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 2.0,
+          "evidence": "2021年度・半径500m。高層建物 1/76区画（対象76区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 21.5,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 29/300区画（対象300区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 38.5,
+          "evidence": "半径1kmの標高差（P95−P05）34.6m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 34.3,
+          "evidence": "2024年度・駅グループ内の最大掲載値 10,686人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt24",
+      "name": "すずかけ台",
+      "prefecture": "東京都",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT24",
+      "lat": 35.517097,
+      "lon": 139.481747,
+      "group": "004466",
+      "comment": "低層住宅の広がりが目立つ",
+      "metrics": {
+        "scale": {
+          "value": 71.9,
+          "evidence": "2021年度・半径1,000m。建物用地 181/296区画（対象296区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 74.8,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 166/296区画（対象296区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 4.0,
+          "evidence": "2021年度・半径500m。高層建物 2/76区画（対象76区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 43.5,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 58/296区画（対象296区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 34.3,
+          "evidence": "半径1kmの標高差（P95−P05）30.8m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 34.0,
+          "evidence": "2024年度・駅グループ内の最大掲載値 10,465人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt25",
+      "name": "南町田グランベリーパーク",
+      "prefecture": "東京都",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT25",
+      "lat": 35.511515,
+      "lon": 139.47044,
+      "group": "004484",
+      "comment": "低層住宅の広がりが目立つ",
+      "metrics": {
+        "scale": {
+          "value": 98.4,
+          "evidence": "2021年度・半径1,000m。建物用地 251/300区画（対象300区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 99.6,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 224/300区画（対象300区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 24.3,
+          "evidence": "2021年度・半径500m。高層建物 12/76区画（対象76区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 5.2,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 7/300区画（対象300区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 18.4,
+          "evidence": "半径1kmの標高差（P95−P05）16.6m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 55.7,
+          "evidence": "2024年度・駅グループ内の最大掲載値 46,967人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt26",
+      "name": "つきみ野",
+      "prefecture": "神奈川県",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT26",
+      "lat": 35.510517,
+      "lon": 139.458557,
+      "group": "004486",
+      "comment": "建物用地が広がる駅前",
+      "metrics": {
+        "scale": {
+          "value": 100,
+          "evidence": "2021年度・半径1,000m。建物用地 256/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 100,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 230/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 8.1,
+          "evidence": "2021年度・半径500m。高層建物 4/76区画（対象76区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 6.6,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 9/301区画（対象301区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 20.6,
+          "evidence": "半径1kmの標高差（P95−P05）18.6m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 34.3,
+          "evidence": "2024年度・駅グループ内の最大掲載値 10,708人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    },
+    {
+      "id": "tokyu-dt27",
+      "name": "中央林間",
+      "prefecture": "神奈川県",
+      "operator": "東急電鉄",
+      "line": "田園都市線",
+      "code": "DT27",
+      "lat": 35.50781,
+      "lon": 139.445115,
+      "group": "004498",
+      "comment": "建物用地が広がる駅前",
+      "metrics": {
+        "scale": {
+          "value": 97.1,
+          "evidence": "2021年度・半径1,000m。建物用地 231/280区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "retail": null,
+        "housing": {
+          "value": 94.8,
+          "evidence": "2021年度・半径1,000m。低層居住系建物 199/280区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "height": {
+          "value": 22.6,
+          "evidence": "2021年度・半径500m。高層建物 11/75区画（対象75区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "order": null,
+        "newness": null,
+        "refined": null,
+        "casual": null,
+        "independent": null,
+        "green": {
+          "value": 16.7,
+          "evidence": "2021年度・半径1,000m。森林・公園緑地 21/280区画（対象302区画）。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L03-b-u-2021.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "relief": {
+          "value": 10.7,
+          "evidence": "半径1kmの標高差（P95−P05）9.6m。有効317/317点。",
+          "urls": [
+            "https://maps.gsi.go.jp/development/demtile.html"
+          ],
+          "date": "2026-12-01",
+          "confidence": "high"
+        },
+        "quiet": null,
+        "activity": {
+          "value": 66.1,
+          "evidence": "2024年度・駅グループ内の最大掲載値 95,830人/日（東急電鉄 田園都市線）。鉄道利用の代理指標。",
+          "urls": [
+            "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+          ],
+          "date": "2026-12-01",
+          "confidence": "medium"
+        },
+        "family": null,
+        "local": null
+      },
+      "locationSource": "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip"
+    }
+  ]
+}

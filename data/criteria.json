@@ -1,0 +1,103 @@
+{
+  "version": "0.1.0",
+  "groups": [
+    {
+      "id": "form",
+      "label": "都市構造",
+      "metrics": [
+        [
+          "scale",
+          "都市規模"
+        ],
+        [
+          "retail",
+          "商業集積度"
+        ],
+        [
+          "housing",
+          "住宅街度"
+        ]
+      ]
+    },
+    {
+      "id": "scape",
+      "label": "街並み",
+      "metrics": [
+        [
+          "height",
+          "建物の高層度"
+        ],
+        [
+          "order",
+          "街並みの整然度"
+        ],
+        [
+          "newness",
+          "街並みの新しさ"
+        ]
+      ]
+    },
+    {
+      "id": "culture",
+      "label": "商業文化",
+      "metrics": [
+        [
+          "refined",
+          "洗練度"
+        ],
+        [
+          "casual",
+          "庶民性"
+        ],
+        [
+          "independent",
+          "個人商店度"
+        ]
+      ]
+    },
+    {
+      "id": "nature",
+      "label": "環境",
+      "metrics": [
+        [
+          "green",
+          "緑地度"
+        ],
+        [
+          "relief",
+          "起伏度"
+        ],
+        [
+          "quiet",
+          "静穏度"
+        ]
+      ]
+    },
+    {
+      "id": "life",
+      "label": "人・生活",
+      "metrics": [
+        [
+          "activity",
+          "にぎわい度"
+        ],
+        [
+          "family",
+          "ファミリー度"
+        ],
+        [
+          "local",
+          "地域生活密着度"
+        ]
+      ]
+    }
+  ],
+  "sourcePeriods": {
+    "scale": "2021年度",
+    "housing": "2021年度",
+    "height": "2021年度",
+    "green": "2021年度",
+    "activity": "2024年度",
+    "relief": "年度は一律に特定できません"
+  }
+}
